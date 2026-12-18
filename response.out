@@ -1,0 +1,12 @@
+eta,q,L*tau0,d 0 0.2 0.17 1.9 max difference 1.388e-17
+eta,q,L*tau0,d 0 0.8 1 0.62 max difference 1.11e-16
+eta,q,L*tau0,d 0 0.45 0.51 0.4 max difference 1.665e-16
+eta,q,L*tau0,d 0.24 0.2 0.17 1.9 max difference 1.388e-17
+eta,q,L*tau0,d 0.24 0.8 1 0.62 max difference 1.11e-16
+eta,q,L*tau0,d 0.24 0.45 0.51 0.4 max difference 1.11e-16
+eta,q,L*tau0,d 1 0.2 0.17 1.9 max difference 1.388e-17
+eta,q,L*tau0,d 1 0.8 1 0.62 max difference 2.22e-16
+eta,q,L*tau0,d 1 0.45 0.51 0.4 max difference 2.22e-16
+eta,q,L*tau0,d 2 0.2 0.17 1.9 max difference 4.163e-17
+eta,q,L*tau0,d 2 0.8 1 0.62 max difference 3.331e-16
+eta,q,L*tau0,d 2 0.45 0.51 0.4 max difference 2.22e-16
